@@ -1,0 +1,1 @@
+/home/chamba/dotfiles/themes/nord/quickshell.qml
